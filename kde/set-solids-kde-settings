@@ -69,6 +69,13 @@ write_config "$CONFIG_HOME/kdeglobals" \
 write_config "$CONFIG_HOME/kdeglobals" \
     --group General --key ColorScheme BreezeDark
 
+# Let the pointer cross between monitors without edge or corner resistance.
+# These Plasma 6 settings are harmless on Plasma 5, which ignores them.
+write_config "$CONFIG_HOME/kwinrc" \
+    --group EdgeBarrier --key EdgeBarrier 0
+write_config "$CONFIG_HOME/kwinrc" \
+    --group EdgeBarrier --key CornerBarrier --type bool false
+
 write_config "$CONFIG_HOME/kscreenlockerrc" \
     --group Daemon --key Autolock --type bool true
 write_config "$CONFIG_HOME/kscreenlockerrc" \

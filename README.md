@@ -28,7 +28,7 @@ Neither command requires a Git clone. Both run without installation prompts. Fai
 
 ## What gets installed
 
-- **Desktop:** KDE Plasma, LightDM/Slick Greeter, fonts, and group wallpapers. Defaults include a dark theme, a 30-minute screen lock, and no automatic display sleep, suspend, or lid-close action.
+- **Desktop:** KDE Plasma, LightDM/Slick Greeter, fonts, and group wallpapers. Defaults include a dark theme, a 30-minute screen lock, no sticky edges or corners between monitors, and no automatic display sleep, suspend, or lid-close action.
 - **Applications:** Chrome, Zoom Workplace, Slack with math-with-slack, Emacs, Evince, Inkscape with TexText, Meld, and FFmpeg.
 - **Research and development:** Git/Git LFS, GitHub CLI (`gh`), Python/pip/Flask, Node.js/npm, Clang/clangd, the NVIDIA CUDA toolkit (`nvcc`), MPICH, development libraries, TeX Live (including `texlive-bibtex-extra`), `latexmk`, and VisIt 3.5/3.4.
 - **AI command-line tools:** Codex, Claude Code, and Gemini CLI, with an isolated Node.js 24 runtime.
